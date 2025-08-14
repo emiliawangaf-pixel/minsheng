@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>民生银行花木支行15周年行庆邀请函</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background: linear-gradient(135deg, #0a1a3a 0%, #1e3a5f 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .invitation-card {
+            background: linear-gradient(to bottom, #f9f9f9, #ffffff);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .gold-border {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(90deg, #d4af37, #f9e076, #d4af37);
+            z-index: 10;
+        }
+        
+        .header {
+            background: linear-gradient(90deg, #003366 0%, #004d99 100%);
+            padding: 30px 20px 25px;
+            text-align: center;
+            color: white;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+        
+        .logo-container {
+            position: relative;
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 15px;
+        }
+        
+        .logo-outer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 2;
+        }
+        
+        .logo-inner {
+            width: 95px;
+            height: 95px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .logo-text {
+            font-weight: 700;
+            font-size: 18px;
+            color: #003366;
+            line-height: 1.2;
+        }
+        
+        .logo-years {
+            font-size: 16px;
+            font-weight: 700;
+            color: #d4af37;
+            margin-top: 3px;
+        }
+        
+        .gold-ring {
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            width: 118px;
+            height: 118px;
+            border: 3px solid #d4af37;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin: 15px 0 8px;
+            letter-spacing: 2px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+        }
+        
+        .subtitle {
+            font-size: 22px;
+            font-weight: 600;
+            color: #f9e076;
+            margin-bottom: 3px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .date {
+            font-size: 16px;
+            margin-top: 10px;
+            color: #f9e076;
+            font-weight: 500;
+        }
+        
+        .content {
+            padding: 30px 20px 20px;
+            position: relative;
+        }
+        
+        .invitation-text {
+            text-align: center;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            color: #444;
+        }
+        
+        .details-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid #d4af37;
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .details-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #d4af37, #f9e076, #d4af37);
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 18px;
+            padding-bottom: 18px;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+        
+        .detail-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .icon-container {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+            box-shadow: 0 3px 10px rgba(0, 51, 102, 0.2);
+        }
+        
+        .icon {
+            font-size: 20px;
+            color: #f9e076;
+        }
+        
+        .detail-content {
+            flex: 1;
+        }
+        
+        .detail-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: #003366;
+            margin-bottom: 5px;
+        }
+        
+        .detail-text {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.5;
+        }
+        
+        .highlight {
+            color: #d4af37;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: #003366;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+            font-size: 14px;
+            position: relative;
+            clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+        }
+        
+        .footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d4af37 0%, #f9e076 100%);
+        }
+        
+        .footer p {
+            margin: 6px 0;
+            line-height: 1.5;
+        }
+        
+        .floating-date {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #d4af37;
+            background: rgba(212, 175, 55, 0.1);
+            padding: 6px 12px;
+            border-radius: 20px;
+            z-index: 5;
+        }
+        
+        .save-instructions {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 14px;
+            text-align: center;
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .save-instructions i {
+            margin-bottom: 8px;
+            font-size: 24px;
+        }
+        
+        .qr-section {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+            gap: 20px;
+        }
+        
+        .qr-box {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            width: 130px;
+        }
+        
+        .qr-title {
+            font-size: 12px;
+            color: #003366;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .qr-placeholder {
+            width: 110px;
+            height: 110px;
+            background: #f0f0f0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 10px;
+            text-align: center;
+            padding: 5px;
+        }
+        
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+            justify-content: center;
+        }
+        
+        .action-btn {
+            flex: 1;
+            background: #003366;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            max-width: 160px;
+        }
+        
+        .action-btn.share {
+            background: linear-gradient(135deg, #d4af37 0%, #f9e076 100%);
+            color: #003366;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="invitation-card">
+            <div class="gold-border"></div>
+            
+            <div class="header">
+                <div class="floating-date">2010-2025</div>
+                <div class="logo-container">
+                    <div class="logo-outer">
+                        <div class="logo-inner">
+                            <div class="logo-text">民生银行</div>
+                            <div class="logo-text">花木支行</div>
+                            <div class="logo-years">15周年</div>
+                        </div>
+                    </div>
+                    <div class="gold-ring"></div>
+                </div>
+                
+                <h1>诚挚邀请</h1>
+                <div class="subtitle">十五周年行庆庆典</div>
+                <div class="date">2010 - 2025</div>
+            </div>
+            
+            <div class="content">
+                <div class="invitation-text">
+                    <p>尊敬的客户与合作伙伴：</p >
+                    <p>十五载春华秋实，感恩一路同行！</p >
+                    <p>诚挚邀请您莅临民生银行花木支行15周年庆典，</p >
+                    <p>与我们共同回顾发展历程，展望美好未来！</p >
+                </div>
+                
+                <div class="details-card">
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-calendar-alt icon"></i>
+                        </div>
+                        <div class="detail-content">
+                            <div class="detail-title">活动时间</div>
+                            <div class="detail-text">
+                                <span class="highlight">2025年8月26日（星期二）</span><br>
+                                上午10:00 - 11:00
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-map-marker-alt icon"></i>
+                        </div>
+                        <div class="detail-content">
+                            <div class="detail-title">活动地点</div>
+                            <div class="detail-text">
+                                <span class="highlight">上海市浦东新区银霄路280号</span><br>
+                                民生银行花木支行
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <div class="icon-container">
+                            <i class="fas fa-gift icon"></i>
+                        </div>
+                        <div class="detail-content">
+                            <div class="detail-title">活动内容</div>
+                            <div class="detail-text">
+                                庆典仪式 · 客户答谢 · 精美茶歇<br>
+                                幸运抽奖 · 专属礼品
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer">
+                <p>民生银行花木支行 敬邀</p >
+                <p>期待您的光临，共襄盛举！</p >
+            </div>
+        </div>
+        
+        <div class="save-instructions">
+            <i class="fas fa-save"></i>
+            <p>长按图片 → 保存到手机相册</p >
+        </div>
+        
+        <div class="qr-section">
+            <div class="qr-box">
+                <div class="qr-title">扫码分享邀请函</div>
+                <div class="qr-placeholder">微信二维码位置</div>
+            </div>
+            
+            <div class="qr-box">
+                <div class="qr-title">扫码加入活动群</div>
+                <div class="qr-placeholder">微信群二维码位置</div>
+            </div>
+        </div>
+        
+        <div class="actions">
+            <button class="action-btn">
+                <i class="fas fa-download"></i> 保存图片
+            </button>
+            <button class="action-btn share">
+                <i class="fas fa-share-alt"></i> 分享邀请函
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // 添加保存图片功能（实际应用中需要服务器支持）
+        document.querySelector('.action-btn').addEventListener('click', function() {
+            alert('请使用手机截图功能保存图片：\n1. 同时按住电源键和音量下键\n2. 或使用手机自带截图功能');
+        });
+        
+        // 添加分享功能
+        document.querySelector('.action-btn.share').addEventListener('click', function() {
+            if(navigator.share) {
+                navigator.share({
+                    title: '民生银行花木支行15周年行庆邀请函',
+                    text: '诚邀您参加我们的15周年庆典活动',
+                    url: window.location.href
+                })
+                .catch(error => console.log('分享失败:', error));
+            } else {
+                alert('请使用手机浏览器的分享功能');
+            }
+        });
+    </script>
+</body>
+</html>
